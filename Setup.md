@@ -8,6 +8,7 @@
 # TDL: https://github.com/iyear/tdl
 
 debug = "False"
+enable_ipv6 = "False"
 bot_token = "123456789:abcdefghijk"
 download_path = "/path/to/save/download/media"
 proxy_url = "httpx://USERNAME:PASSWORD@PROXY_HOST:PROXY_PORT"
